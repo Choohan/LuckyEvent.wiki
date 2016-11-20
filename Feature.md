@@ -1,4 +1,3 @@
-# Feature
 ## Main Feature
 - Configure Everything
 - Light
