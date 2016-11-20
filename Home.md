@@ -1,7 +1,7 @@
 # Introduction of ChooHan
-I am a Developer which skilled Java, HTML, CSS, MYSQL and more~ I love to code and i like to share!
-Facebook page - https://www.facebook.com/ChooHan-Workshop-951340161660041/
-Website - http://www.chworkspace.tk
+I am a Developer which skilled Java, HTML, CSS, MYSQL and more~ I love to code and i like to share!<br>
+Facebook page - https://www.facebook.com/ChooHan-Workshop-951340161660041/<br>
+Website - http://www.chworkspace.tk<br>
 
 ***
 
