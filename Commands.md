@@ -29,3 +29,17 @@
 
 ## LuckyExchanger
 * /lex - exchange item
+
+***
+
+## LuckyNumber
+* /ln - check your luckynumber
+* /ln reset - reset your luckynumber
+* /ln reettoday - reset today luckynumber
+* /ln today - check today luckynumber
+* /ln claim - claim your rewards
+
+***
+
+## Dice
+* /dice - dice a number
